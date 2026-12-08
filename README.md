@@ -15,5 +15,7 @@ Based on [ikuokuo/pdfium-reader: PDFium Reader](https://github.com/ikuokuo/pdfiu
 
     clang -I $PDF_DIR/public -o init init.c -L $PDF_DIR/out/Debug -lstdc++ -framework AppKit $PDF_LIBS
     ```
+- https://github.com/embedpdf/runtime/blob/embedpdf/main/.github/workflows/release-libpdfium.yml
+
 ### Reference
 - [PDFium 渲染 - SegmentFault 思否](https://segmentfault.com/a/1190000041060780)
